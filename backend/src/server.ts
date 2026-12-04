@@ -85,6 +85,12 @@ app.post("/api/quiz/submit", (req, res) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`Math Learning API running on http://localhost:${PORT}`);
-});
+// Only listen when running locally (not on Vercel)
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`Math Learning API running on http://localhost:${PORT}`);
+  });
+}
+
+// Export for Vercel serverless
+export default app;
