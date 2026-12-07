@@ -25,7 +25,7 @@ export default function Layout() {
               onClick={() => navigate("/")}
               className="flex items-center gap-2"
             >
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-500 flex items-center justify-center">
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-pink-400 to-orange-400 flex items-center justify-center">
                 <BookOpen size={18} className="text-white" />
               </div>
               <div className="text-left">

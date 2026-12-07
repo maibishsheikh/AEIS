@@ -48,7 +48,7 @@ export const topics: Topic[] = [
     title: "Numbers & Place Value",
     description: "Learn about hundreds, tens and ones by building numbers with blocks!",
     icon: "blocks",
-    color: "#6366f1",
+    color: "#FF6B6B",
     objectives: [
       "Understand numbers up to 1,000",
       "Know the value of hundreds, tens and ones",
@@ -65,7 +65,7 @@ export const topics: Topic[] = [
     title: "Addition & Subtraction",
     description: "Add and subtract numbers using blocks and a number line!",
     icon: "plus-minus",
-    color: "#10b981",
+    color: "#4ECDC4",
     objectives: [
       "Add numbers within 1,000",
       "Subtract numbers within 1,000",
@@ -82,7 +82,7 @@ export const topics: Topic[] = [
     title: "Multiplication & Division",
     description: "Discover multiplication as equal groups and division as fair sharing!",
     icon: "grid",
-    color: "#f59e0b",
+    color: "#FFE66D",
     objectives: [
       "Understand multiplication as repeated addition",
       "Create and count equal groups",
@@ -93,6 +93,40 @@ export const topics: Topic[] = [
     ],
     introduction: "Multiplication is a quick way to add the same number many times. If you have 3 bags with 4 apples in each bag, you can count 4 + 4 + 4 = 12 apples. That's the same as 3 × 4 = 12! Division is the opposite — it means sharing things equally. If you have 12 apples and 3 friends, each friend gets 12 ÷ 3 = 4 apples. Let's explore!",
     simulationType: "multiplication-division"
+  },
+  {
+    id: "shapes-geometry",
+    title: "Shapes & Geometry",
+    description: "Explore 2D and 3D shapes, count sides and corners, and build amazing figures!",
+    icon: "shapes",
+    color: "#A78BFA",
+    objectives: [
+      "Identify basic 2D shapes (circle, triangle, square, rectangle)",
+      "Count sides and corners of shapes",
+      "Recognise 3D shapes (cube, cone, cylinder, sphere)",
+      "Find shapes inside complex figures",
+      "Complete patterns with shapes",
+      "Understand symmetry"
+    ],
+    introduction: "Shapes are all around us! A door is a rectangle, a wheel is a circle, and a dice is a cube. Each shape has special things about it — like how many sides and corners it has. Let's explore different shapes, learn their names, and discover how to spot them in everyday objects!",
+    simulationType: "shapes-geometry"
+  },
+  {
+    id: "patterns-logic",
+    title: "Patterns & Logic",
+    description: "Crack number patterns, shape sequences and fun logic puzzles!",
+    icon: "puzzle",
+    color: "#FF9F43",
+    objectives: [
+      "Spot and continue number patterns",
+      "Complete shape pattern sequences",
+      "Solve logic puzzles with clues",
+      "Find missing numbers in sequences",
+      "Identify what does not belong",
+      "Use reasoning to solve problems"
+    ],
+    introduction: "Patterns are everywhere — in numbers, shapes, and even in nature! When you see 2, 4, 6, 8... can you guess what comes next? That's pattern-spotting! We'll also solve fun logic puzzles where you have to be a detective and use clues to find the answer. Let's train your brain!",
+    simulationType: "patterns-logic"
   }
 ];
 
@@ -131,5 +165,29 @@ export const questions: Question[] = [
   { id: "md-q7", topicId: "multiplication-division", type: "multiple-choice", question: "A farmer has 5 rows of apple trees. Each row has 3 trees. How many trees does the farmer have?", options: ["8", "15", "12", "53"], correctAnswer: "15", explanation: "5 rows of 3 trees means 5 × 3 = 15 trees. That's 3 + 3 + 3 + 3 + 3 = 15!", difficulty: "medium" },
   { id: "md-q8", topicId: "multiplication-division", type: "numeric", question: "20 children need to form groups of 4. How many groups will there be?", correctAnswer: "5", explanation: "20 ÷ 4 = 5 groups. We can check: 5 × 4 = 20. ✓ Each group has exactly 4 children!", difficulty: "medium" },
   { id: "md-q9", topicId: "multiplication-division", type: "multiple-choice", question: "Which of these shows 2 × 6?", options: ["2 groups of 6 objects", "6 groups of 6 objects", "2 groups of 2 objects", "1 group of 8 objects"], correctAnswer: "2 groups of 6 objects", explanation: "2 × 6 means 2 groups with 6 in each group. So the picture should show 2 groups of 6 objects, giving us 12 in total!", difficulty: "medium" },
-  { id: "md-q10", topicId: "multiplication-division", type: "numeric", question: "Mia has 24 stickers. She shares them equally among 4 friends. How many stickers does each friend get?", correctAnswer: "6", explanation: "24 ÷ 4 = 6. Each friend gets 6 stickers. Check: 4 × 6 = 24. ✓ That's fair sharing!", difficulty: "medium" }
+  { id: "md-q10", topicId: "multiplication-division", type: "numeric", question: "Mia has 24 stickers. She shares them equally among 4 friends. How many stickers does each friend get?", correctAnswer: "6", explanation: "24 ÷ 4 = 6. Each friend gets 6 stickers. Check: 4 × 6 = 24. ✓ That's fair sharing!", difficulty: "medium" },
+
+  // SHAPES & GEOMETRY (10 questions — AEIS-style)
+  { id: "sg-q1", topicId: "shapes-geometry", type: "multiple-choice", question: "How many sides does a triangle have?", options: ["2", "3", "4", "5"], correctAnswer: "3", explanation: "A triangle always has exactly 3 sides. The word 'tri' means three! It also has 3 corners (vertices).", difficulty: "easy" },
+  { id: "sg-q2", topicId: "shapes-geometry", type: "multiple-choice", question: "Which shape has 4 equal sides and 4 right angles?", options: ["Rectangle", "Triangle", "Square", "Circle"], correctAnswer: "Square", explanation: "A square has 4 sides that are all the same length and 4 corners that are all right angles (like the corner of a book). A rectangle has right angles too, but its sides are not all equal!", difficulty: "easy" },
+  { id: "sg-q3", topicId: "shapes-geometry", type: "numeric", question: "How many corners does a rectangle have?", correctAnswer: "4", explanation: "A rectangle has 4 corners (also called vertices). Each corner is a right angle — it looks like the letter L!", difficulty: "easy" },
+  { id: "sg-q4", topicId: "shapes-geometry", type: "multiple-choice", question: "Which shape has no sides and no corners?", options: ["Square", "Triangle", "Pentagon", "Circle"], correctAnswer: "Circle", explanation: "A circle is perfectly round — it has no straight sides and no corners. It's the only common shape with zero sides!", difficulty: "easy" },
+  { id: "sg-q5", topicId: "shapes-geometry", type: "multiple-choice", question: "A stop sign is shaped like which polygon?", options: ["Hexagon (6 sides)", "Pentagon (5 sides)", "Octagon (8 sides)", "Square (4 sides)"], correctAnswer: "Octagon (8 sides)", explanation: "A stop sign is an octagon — it has 8 sides. 'Octo' means eight, like how an octopus has 8 arms!", difficulty: "medium" },
+  { id: "sg-q6", topicId: "shapes-geometry", type: "numeric", question: "How many sides does a hexagon have?", correctAnswer: "6", explanation: "A hexagon has 6 sides. 'Hex' means six. Honeycomb cells are shaped like hexagons!", difficulty: "medium" },
+  { id: "sg-q7", topicId: "shapes-geometry", type: "multiple-choice", question: "Which 3D shape looks like a ball?", options: ["Cube", "Cone", "Sphere", "Cylinder"], correctAnswer: "Sphere", explanation: "A sphere is a perfectly round 3D shape — just like a ball! It has no flat faces, no edges, and no corners.", difficulty: "easy" },
+  { id: "sg-q8", topicId: "shapes-geometry", type: "multiple-choice", question: "If you draw a line across the middle of a square, you get two:", options: ["Triangles", "Circles", "Rectangles", "Pentagons"], correctAnswer: "Rectangles", explanation: "Cutting a square in half with a straight line gives you two rectangles (each is half the square). If you cut diagonally from corner to corner, you'd get two triangles!", difficulty: "medium" },
+  { id: "sg-q9", topicId: "shapes-geometry", type: "multiple-choice", question: "How many triangles can you see in this figure: a big triangle divided into 4 small triangles?", options: ["4", "5", "6", "8"], correctAnswer: "5", explanation: "There are 4 small triangles plus 1 big triangle that contains them all = 5 triangles total. Sometimes shapes hide inside other shapes!", difficulty: "challenging", hint: "Don't forget to count the big triangle that's made up of all the small ones!" },
+  { id: "sg-q10", topicId: "shapes-geometry", type: "multiple-choice", question: "Which shape has 5 sides?", options: ["Hexagon", "Square", "Pentagon", "Octagon"], correctAnswer: "Pentagon", explanation: "A pentagon has exactly 5 sides. 'Penta' means five — like the Pentagon building in America, which is shaped like a 5-sided polygon!", difficulty: "medium" },
+
+  // PATTERNS & LOGIC (10 questions — AEIS-style)
+  { id: "pl-q1", topicId: "patterns-logic", type: "multiple-choice", question: "What comes next in the pattern? 2, 4, 6, 8, ___", options: ["9", "10", "12", "14"], correctAnswer: "10", explanation: "This pattern adds 2 each time: 2, 4, 6, 8, 10. We are counting by twos! The next number after 8 + 2 = 10.", difficulty: "easy" },
+  { id: "pl-q2", topicId: "patterns-logic", type: "numeric", question: "What comes next? 5, 10, 15, 20, ___", correctAnswer: "25", explanation: "The pattern adds 5 each time: 5, 10, 15, 20, 25. We are counting by fives! 20 + 5 = 25.", difficulty: "easy" },
+  { id: "pl-q3", topicId: "patterns-logic", type: "multiple-choice", question: "Which number does NOT belong? 2, 4, 6, 9, 10", options: ["2", "6", "9", "10"], correctAnswer: "9", explanation: "All the other numbers are even (they can be divided by 2), but 9 is an odd number. It doesn't belong in this pattern of even numbers!", difficulty: "medium" },
+  { id: "pl-q4", topicId: "patterns-logic", type: "multiple-choice", question: "What comes next? 1, 2, 4, 7, 11, ___", options: ["14", "15", "16", "17"], correctAnswer: "16", explanation: "The differences grow by 1 each time: +1, +2, +3, +4, +5. So after 11, add 5 to get 16!", difficulty: "challenging", hint: "Look at how much is added each time. The amount added keeps growing!" },
+  { id: "pl-q5", topicId: "patterns-logic", type: "multiple-choice", question: "Tom is taller than Ali. Ali is taller than Sam. Who is the shortest?", options: ["Tom", "Ali", "Sam", "They are all the same height"], correctAnswer: "Sam", explanation: "Tom > Ali > Sam. Since Tom is taller than Ali, and Ali is taller than Sam, Sam must be the shortest. This is called ordering!", difficulty: "medium" },
+  { id: "pl-q6", topicId: "patterns-logic", type: "multiple-choice", question: "What comes next? 100, 90, 80, 70, ___", options: ["50", "60", "65", "75"], correctAnswer: "60", explanation: "The pattern subtracts 10 each time: 100, 90, 80, 70, 60. We are counting backwards by tens! 70 - 10 = 60.", difficulty: "easy" },
+  { id: "pl-q7", topicId: "patterns-logic", type: "multiple-choice", question: "Monday, Wednesday, Friday, ___. What day comes next following the pattern?", options: ["Saturday", "Sunday", "Tuesday", "Thursday"], correctAnswer: "Sunday", explanation: "The pattern skips every other day: Monday (skip Tue), Wednesday (skip Thu), Friday (skip Sat), Sunday! We skip one day each time.", difficulty: "medium" },
+  { id: "pl-q8", topicId: "patterns-logic", type: "numeric", question: "If the pattern is: 3, 6, 9, 12, what is the next number?", correctAnswer: "15", explanation: "The pattern adds 3 each time: 3, 6, 9, 12, 15. We are counting by threes! This is the same as the 3 times table: 3×1, 3×2, 3×3, 3×4, 3×5.", difficulty: "easy" },
+  { id: "pl-q9", topicId: "patterns-logic", type: "multiple-choice", question: "I have 4 legs, a flat top, and people sit at me to eat. What am I?", options: ["Chair", "Table", "Bed", "Cupboard"], correctAnswer: "Table", explanation: "A table has 4 legs, a flat top, and people sit at it to eat meals. This is a logic puzzle — you use the clues to figure out the answer!", difficulty: "easy" },
+  { id: "pl-q10", topicId: "patterns-logic", type: "multiple-choice", question: "Look at the pattern: 28, 26, 24, 22, 19, 18, 16. Which number does NOT belong?", options: ["26", "22", "19", "16"], correctAnswer: "19", explanation: "The pattern subtracts 2 each time: 28, 26, 24, 22, 20, 18, 16. The number 19 doesn't fit — it should be 20! Finding the odd one out means checking the rule.", difficulty: "challenging", hint: "The pattern goes down by 2 each time. Which number breaks this rule?" }
 ];

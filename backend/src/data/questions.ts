@@ -305,5 +305,208 @@ export const questions: Question[] = [
     correctAnswer: "6",
     explanation: "24 ÷ 4 = 6. Each friend gets 6 stickers. Check: 4 × 6 = 24. ✓ That's fair sharing!",
     difficulty: "medium"
+  },
+
+  // ===== SHAPES & GEOMETRY QUESTIONS (10) =====
+  {
+    id: "sg-q1",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "How many sides does a triangle have?",
+    options: ["2", "3", "4", "5"],
+    correctAnswer: "3",
+    explanation: "A triangle always has exactly 3 sides. The word 'tri' means three! It also has 3 corners (vertices).",
+    difficulty: "easy"
+  },
+  {
+    id: "sg-q2",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "Which shape has 4 equal sides and 4 right angles?",
+    options: ["Rectangle", "Triangle", "Square", "Circle"],
+    correctAnswer: "Square",
+    explanation: "A square has 4 sides that are all the same length and 4 corners that are all right angles (like the corner of a book). A rectangle has right angles too, but its sides are not all equal!",
+    difficulty: "easy"
+  },
+  {
+    id: "sg-q3",
+    topicId: "shapes-geometry",
+    type: "numeric",
+    question: "How many corners does a rectangle have?",
+    correctAnswer: "4",
+    explanation: "A rectangle has 4 corners (also called vertices). Each corner is a right angle — it looks like the letter L!",
+    difficulty: "easy"
+  },
+  {
+    id: "sg-q4",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "Which shape has no sides and no corners?",
+    options: ["Square", "Triangle", "Pentagon", "Circle"],
+    correctAnswer: "Circle",
+    explanation: "A circle is perfectly round — it has no straight sides and no corners. It's the only common shape with zero sides!",
+    difficulty: "easy"
+  },
+  {
+    id: "sg-q5",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "A stop sign is shaped like which polygon?",
+    options: ["Hexagon (6 sides)", "Pentagon (5 sides)", "Octagon (8 sides)", "Square (4 sides)"],
+    correctAnswer: "Octagon (8 sides)",
+    explanation: "A stop sign is an octagon — it has 8 sides. 'Octo' means eight, like how an octopus has 8 arms!",
+    difficulty: "medium"
+  },
+  {
+    id: "sg-q6",
+    topicId: "shapes-geometry",
+    type: "numeric",
+    question: "How many sides does a hexagon have?",
+    correctAnswer: "6",
+    explanation: "A hexagon has 6 sides. 'Hex' means six. Honeycomb cells are shaped like hexagons!",
+    difficulty: "medium"
+  },
+  {
+    id: "sg-q7",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "Which 3D shape looks like a ball?",
+    options: ["Cube", "Cone", "Sphere", "Cylinder"],
+    correctAnswer: "Sphere",
+    explanation: "A sphere is a perfectly round 3D shape — just like a ball! It has no flat faces, no edges, and no corners.",
+    difficulty: "easy"
+  },
+  {
+    id: "sg-q8",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "If you draw a line across the middle of a square, you get two:",
+    options: ["Triangles", "Circles", "Rectangles", "Pentagons"],
+    correctAnswer: "Rectangles",
+    explanation: "Cutting a square in half with a straight line gives you two rectangles (each is half the square). If you cut diagonally from corner to corner, you'd get two triangles!",
+    difficulty: "medium"
+  },
+  {
+    id: "sg-q9",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "How many triangles can you see in this figure: a big triangle divided into 4 small triangles?",
+    options: ["4", "5", "6", "8"],
+    correctAnswer: "5",
+    explanation: "There are 4 small triangles plus 1 big triangle that contains them all = 5 triangles total. Sometimes shapes hide inside other shapes!",
+    difficulty: "challenging",
+    hint: "Don't forget to count the big triangle that's made up of all the small ones!"
+  },
+  {
+    id: "sg-q10",
+    topicId: "shapes-geometry",
+    type: "multiple-choice",
+    question: "Which shape has 5 sides?",
+    options: ["Hexagon", "Square", "Pentagon", "Octagon"],
+    correctAnswer: "Pentagon",
+    explanation: "A pentagon has exactly 5 sides. 'Penta' means five — like the Pentagon building in America, which is shaped like a 5-sided polygon!",
+    difficulty: "medium"
+  },
+
+  // ===== PATTERNS & LOGIC QUESTIONS (10) =====
+  {
+    id: "pl-q1",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "What comes next in the pattern? 2, 4, 6, 8, ___",
+    options: ["9", "10", "12", "14"],
+    correctAnswer: "10",
+    explanation: "This pattern adds 2 each time: 2, 4, 6, 8, 10. We are counting by twos! The next number after 8 + 2 = 10.",
+    difficulty: "easy"
+  },
+  {
+    id: "pl-q2",
+    topicId: "patterns-logic",
+    type: "numeric",
+    question: "What comes next? 5, 10, 15, 20, ___",
+    correctAnswer: "25",
+    explanation: "The pattern adds 5 each time: 5, 10, 15, 20, 25. We are counting by fives! 20 + 5 = 25.",
+    difficulty: "easy"
+  },
+  {
+    id: "pl-q3",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "Which number does NOT belong? 2, 4, 6, 9, 10",
+    options: ["2", "6", "9", "10"],
+    correctAnswer: "9",
+    explanation: "All the other numbers are even (they can be divided by 2), but 9 is an odd number. It doesn't belong in this pattern of even numbers!",
+    difficulty: "medium"
+  },
+  {
+    id: "pl-q4",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "What comes next? 1, 2, 4, 7, 11, ___",
+    options: ["14", "15", "16", "17"],
+    correctAnswer: "16",
+    explanation: "The differences grow by 1 each time: +1, +2, +3, +4, +5. So after 11, add 5 to get 16!",
+    difficulty: "challenging",
+    hint: "Look at how much is added each time. The amount added keeps growing!"
+  },
+  {
+    id: "pl-q5",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "Tom is taller than Ali. Ali is taller than Sam. Who is the shortest?",
+    options: ["Tom", "Ali", "Sam", "They are all the same height"],
+    correctAnswer: "Sam",
+    explanation: "Tom > Ali > Sam. Since Tom is taller than Ali, and Ali is taller than Sam, Sam must be the shortest. This is called ordering!",
+    difficulty: "medium"
+  },
+  {
+    id: "pl-q6",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "What comes next? 100, 90, 80, 70, ___",
+    options: ["50", "60", "65", "75"],
+    correctAnswer: "60",
+    explanation: "The pattern subtracts 10 each time: 100, 90, 80, 70, 60. We are counting backwards by tens! 70 - 10 = 60.",
+    difficulty: "easy"
+  },
+  {
+    id: "pl-q7",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "Monday, Wednesday, Friday, ___. What day comes next following the pattern?",
+    options: ["Saturday", "Sunday", "Tuesday", "Thursday"],
+    correctAnswer: "Sunday",
+    explanation: "The pattern skips every other day: Monday (skip Tue), Wednesday (skip Thu), Friday (skip Sat), Sunday! We skip one day each time.",
+    difficulty: "medium"
+  },
+  {
+    id: "pl-q8",
+    topicId: "patterns-logic",
+    type: "numeric",
+    question: "If the pattern is: 3, 6, 9, 12, what is the next number?",
+    correctAnswer: "15",
+    explanation: "The pattern adds 3 each time: 3, 6, 9, 12, 15. We are counting by threes! This is the same as the 3 times table: 3×1, 3×2, 3×3, 3×4, 3×5.",
+    difficulty: "easy"
+  },
+  {
+    id: "pl-q9",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "I have 4 legs, a flat top, and people sit at me to eat. What am I?",
+    options: ["Chair", "Table", "Bed", "Cupboard"],
+    correctAnswer: "Table",
+    explanation: "A table has 4 legs, a flat top, and people sit at it to eat meals. This is a logic puzzle — you use the clues to figure out the answer!",
+    difficulty: "easy"
+  },
+  {
+    id: "pl-q10",
+    topicId: "patterns-logic",
+    type: "multiple-choice",
+    question: "Look at the pattern: 28, 26, 24, 22, 19, 18, 16. Which number does NOT belong?",
+    options: ["26", "22", "19", "16"],
+    correctAnswer: "19",
+    explanation: "The pattern subtracts 2 each time: 28, 26, 24, 22, 20, 18, 16. The number 19 doesn't fit — it should be 20! Finding the odd one out means checking the rule.",
+    difficulty: "challenging",
+    hint: "The pattern goes down by 2 each time. Which number breaks this rule?"
   }
 ];

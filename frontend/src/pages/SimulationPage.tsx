@@ -5,6 +5,8 @@ import { useProgress } from "../hooks/useProgress";
 import PlaceValueSim from "../simulations/PlaceValueSim";
 import AddSubSim from "../simulations/AddSubSim";
 import MulDivSim from "../simulations/MulDivSim";
+import GeometrySim from "../simulations/GeometrySim";
+import PatternsSim from "../simulations/PatternsSim";
 
 export default function SimulationPage() {
   const { topicId } = useParams<{ topicId: string }>();
@@ -43,7 +45,7 @@ export default function SimulationPage() {
             className="w-10 h-10 rounded-xl flex items-center justify-center text-xl"
             style={{ backgroundColor: `${topic.color}15` }}
           >
-            {topic.id === "place-value" ? "🧱" : topic.id === "addition-subtraction" ? "➕" : "✖️"}
+            {topic.id === "place-value" ? "🧱" : topic.id === "addition-subtraction" ? "➕" : topic.id === "multiplication-division" ? "✖️" : topic.id === "shapes-geometry" ? "🔷" : "🧩"}
           </div>
           <div>
             <h2 className="text-2xl font-bold text-gray-800">{topic.title}</h2>
@@ -57,6 +59,8 @@ export default function SimulationPage() {
         {topic.id === "place-value" && <PlaceValueSim onComplete={handleComplete} />}
         {topic.id === "addition-subtraction" && <AddSubSim onComplete={handleComplete} />}
         {topic.id === "multiplication-division" && <MulDivSim onComplete={handleComplete} />}
+        {topic.id === "shapes-geometry" && <GeometrySim onComplete={handleComplete} />}
+        {topic.id === "patterns-logic" && <PatternsSim onComplete={handleComplete} />}
       </div>
 
       {/* Post-simulation actions */}

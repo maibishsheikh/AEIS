@@ -7,7 +7,7 @@
 body {
   margin: 0;
   font-family: 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  background: linear-gradient(135deg, #f0f4ff 0%, #fdf2f8 50%, #ecfdf5 100%);
+  background: linear-gradient(135deg, #fff7ed 0%, #fdf2f8 35%, #eff6ff 65%, #ecfdf5 100%);
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

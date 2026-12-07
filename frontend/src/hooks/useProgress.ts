@@ -64,7 +64,7 @@ export function useProgress() {
   );
 
   const getOverallProgress = useCallback((): number => {
-    const totalModules = 3;
+    const totalModules = 5;
     const completedModules = progress.completedSimulations.length;
     const quizzedModules = new Set(
       progress.quizResults.map((r) => r.topicId)

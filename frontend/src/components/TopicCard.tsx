@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
-import { BookOpen, CheckCircle, Trophy, Blocks, PlusCircle, Grid3X3 } from "lucide-react";
+import { BookOpen, CheckCircle, Trophy, Blocks, PlusCircle, Grid3X3, Shapes, Puzzle } from "lucide-react";
 import ProgressBar from "./ProgressBar";
 
 interface TopicCardProps {
@@ -24,6 +24,8 @@ function TopicIcon({ icon, color }: { icon: string; color: string }) {
     case "blocks": return <Blocks {...props} />;
     case "plus-minus": return <PlusCircle {...props} />;
     case "grid": return <Grid3X3 {...props} />;
+    case "shapes": return <Shapes {...props} />;
+    case "puzzle": return <Puzzle {...props} />;
     default: return <BookOpen {...props} />;
   }
 }

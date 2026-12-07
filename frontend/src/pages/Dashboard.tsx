@@ -28,7 +28,7 @@ export default function Dashboard() {
         animate={{ opacity: 1, y: 0 }}
         className="text-center mb-8"
       >
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-50 text-indigo-600 text-sm font-medium mb-4">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pink-50 text-pink-500 text-sm font-medium mb-4">
           <Star size={16} className="animate-bounce-gentle" />
           Welcome to MathExplorer!
         </div>
@@ -50,8 +50,8 @@ export default function Dashboard() {
       >
         <div className="bg-white rounded-2xl p-5 shadow-sm border border-gray-50">
           <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center">
-              <TrendingUp size={20} className="text-indigo-500" />
+            <div className="w-10 h-10 rounded-xl bg-pink-50 flex items-center justify-center">
+              <TrendingUp size={20} className="text-pink-500" />
             </div>
             <div>
               <p className="text-xs text-gray-400 font-medium">
@@ -64,7 +64,7 @@ export default function Dashboard() {
           </div>
           <ProgressBar
             value={overallProgress}
-            color="#6366f1"
+            color="#FF6B6B"
             height={8}
             showLabel={false}
           />
@@ -72,8 +72,8 @@ export default function Dashboard() {
 
         <div className="bg-white rounded-2xl p-5 shadow-sm border border-gray-50">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center">
-              <Award size={20} className="text-emerald-500" />
+            <div className="w-10 h-10 rounded-xl bg-teal-50 flex items-center justify-center">
+              <Award size={20} className="text-teal-500" />
             </div>
             <div>
               <p className="text-xs text-gray-400 font-medium">
@@ -92,8 +92,8 @@ export default function Dashboard() {
 
         <div className="bg-white rounded-2xl p-5 shadow-sm border border-gray-50">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-amber-50 flex items-center justify-center">
-              <Star size={20} className="text-amber-500" />
+            <div className="w-10 h-10 rounded-xl bg-orange-50 flex items-center justify-center">
+              <Star size={20} className="text-orange-400" />
             </div>
             <div>
               <p className="text-xs text-gray-400 font-medium">
@@ -117,7 +117,7 @@ export default function Dashboard() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
         {topics.map((topic, i) => (
           <TopicCard
             key={topic.id}
